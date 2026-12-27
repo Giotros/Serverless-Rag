@@ -106,3 +106,8 @@ benchmarks/outputs/
 
 # ─── Docker ──────────────────────────────────────────────────────────────────
 .docker/
+# Additions to merge into .gitignore (skip lines already present)
+.env.*
+!.env.example
+*.pyc
+.aws-sam/
