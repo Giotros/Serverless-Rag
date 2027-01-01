@@ -33,4 +33,4 @@ mypy>=1.8.0
 
 # Utilities
 requests>=2.31.0
-tenacity>=8.2.0  # Retry logic
+tenacity>=9.2.1  # Retry logic
